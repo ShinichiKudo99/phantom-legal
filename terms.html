@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phantom Bot Terms</title>
+<meta name="description" content="Terms of Service for Phantom Bot (Shinichi Kudo Bot), a Discord bot.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal legal document, calm and easy to scan
+   IDEA a printed terms booklet: plain cover band, numbered clauses, margin summary
+   PICTURE "at a glance" panel: the eight things users most need to know
+   COLOUR white ground, near-black ink, one sober blue; night #101318
+   TYPE Inter Tight 600 headings + Inter body
+   LAYOUT title band, glance panel, then one reading column with a section index */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101318);--ink:light-dark(#14171c,#e9edf2);--soft:light-dark(#4b5563,#a8b0bb);--line:light-dark(#e3e6ea,#262b33);--blue:light-dark(#1f4fd8,#7aa2ff);--panel:light-dark(#f4f6fa,#161a21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,16px)}
+header{border-bottom:1px solid var(--line)}
+.top{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:20px 0}
+.brand{display:flex;align-items:center;gap:12px;font:600 17px/1.2 "Inter Tight",Inter,sans-serif}
+.brand svg{width:34px;height:34px;flex:none}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang a{display:inline-flex;align-items:center;min-height:38px;padding:0 16px;border-radius:999px;text-decoration:none;color:var(--soft);font-weight:500;font-size:15px}
+.lang a[aria-current=true]{background:var(--ink);color:var(--bg)}
+.title{padding:clamp(28px,5vw,56px) 0 clamp(24px,4vw,40px)}
+h1{font:700 clamp(32px,5vw,48px)/1.05 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+.meta{color:var(--soft);margin:0;font-size:15.5px}
+.meta b{color:var(--ink);font-weight:600}
+.glance{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,32px);margin:0 0 clamp(28px,4vw,48px)}
+.glance h2{margin:0 0 6px;font:600 22px/1.2 "Inter Tight",Inter,sans-serif}
+.glance>p{margin:0 0 18px;color:var(--soft)}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px 28px;margin:0;padding:0;list-style:none}
+.points li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start}
+.points svg{width:28px;height:28px;color:var(--blue)}
+.points b{display:block;font-weight:600}
+.points span{color:var(--soft);font-size:15px;line-height:1.5}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px 18px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:8px;font-size:15px}
+nav.toc a{text-decoration:none;color:var(--soft);padding:6px 0}
+nav.toc a:hover{color:var(--blue)}
+@media(min-width:900px){nav.toc{position:sticky;top:0;background:var(--bg);z-index:2}}
+main section{padding:26px 0 6px;border-bottom:1px solid var(--line)}
+main section:last-of-type{border-bottom:0}
+h3{font:600 21px/1.25 "Inter Tight",Inter,sans-serif;margin:0 0 10px;display:flex;gap:12px}
+h3 .n{color:var(--blue);min-width:1.6em}
+main p,main li{max-width:70ch}
+main ul{padding-left:1.2em}
+main li{margin:4px 0}
+.note{border-left:3px solid var(--blue);padding:4px 0 4px 14px;color:var(--soft);margin:14px 0}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 48px;color:var(--soft);font-size:15px}
+footer p{margin:6px 0;max-width:80ch}
+[data-lang]{display:none}
+body.en [data-lang=en],body.ms [data-lang=ms]{display:block}
+.docs{display:flex;gap:20px;font-size:15px;margin-left:auto}.docs a{color:var(--soft);text-decoration:none;padding:8px 0}.docs a[aria-current=page]{color:var(--ink);font-weight:600;box-shadow:inset 0 -2px var(--blue)}
+</style>
+</head>
+<body class="en">
+<header>
+  <div class="wrap top">
+    <div class="brand">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#1f4fd8"/><path d="M17 7c-5 0-8.5 3.6-8.5 8.6V27l2.8-2.2 2.9 2.2 2.8-2.2 2.8 2.2 2.9-2.2 2.8 2.2V15.6C25.5 10.6 22 7 17 7Z" fill="#fff"/><circle cx="13.6" cy="16" r="1.9" fill="#1f4fd8"/><circle cx="20.4" cy="16" r="1.9" fill="#1f4fd8"/></svg>
+      Phantom Bot
+    </div>
+    <nav class="docs" aria-label="Documents"><a href="terms.html" data-keep aria-current="page">Terms</a><a href="privacy.html" data-keep>Privacy</a></nav>
+    <div class="lang" role="group" aria-label="Language / Bahasa">
+      <a href="#en" id="l-en" aria-current="true">English</a>
+      <a href="#ms" id="l-ms" aria-current="false">Bahasa Melayu</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+<!-- ============================== ENGLISH ============================== -->
+<div data-lang="en">
+  <div class="title">
+    <h1>Terms of Service</h1>
+    <p class="meta">For <b>Phantom Bot</b> (also called Shinichi Kudo Bot) and the custom bots created with it. Effective <b>29 November 2026</b>. Operated by <b>Shinichi Kudo (Deduxion)</b>, Malaysia.</p>
+  </div>
+
+  <div class="glance">
+    <h2>At a glance</h2>
+    <p>This summary is for convenience. The full terms below are what apply.</p>
+    <ul class="points">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12l5 5L20 6"/></svg><div><b>Using the bot means you accept</b><span>these terms, plus Discord's own Terms of Service and Community Guidelines.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><div><b>Same age rules as Discord</b><span>At least 13, or the minimum age to use Discord where you live.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3Z"/></svg><div><b>Server staff run moderation</b><span>Admins choose the settings. Ask your server's staff about bans, warns or appeals.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M12 5v14"/></svg><div><b>No abuse</b><span>No spam, exploits, raids, harassment, or using the bot to break Discord's rules.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg><div><b>Virtual items have no real value</b><span>XP, levels, coins and shop items cannot be sold or exchanged for money.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7v5l3 2"/></svg><div><b>No uptime promise</b><span>The bot is provided "as is". Features may change or stop at any time.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h10M4 17h7"/></svg><div><b>AI answers can be wrong</b><span>Do not rely on them for medical, legal, money or safety decisions.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/></svg><div><b>We do not sell your data</b><span>What we store and why is explained in the <a href="privacy.html">Privacy Policy</a>.</span></div></li>
+    </ul>
+  </div>
+
+  <nav class="toc scroll" aria-label="Sections">
+    <a href="#en-1">Agreement</a><a href="#en-2">Eligibility</a><a href="#en-3">The service</a><a href="#en-4">Acceptable use</a><a href="#en-5">Server admins</a><a href="#en-6">Custom bots</a><a href="#en-7">Content</a><a href="#en-8">Special features</a><a href="#en-9">Third parties</a><a href="#en-10">Paid features</a><a href="#en-11">Ending access</a><a href="#en-12">Disclaimers</a><a href="#en-13">Changes &amp; law</a><a href="#en-14">Contact</a>
+  </nav>
+
+  <main>
+    <section id="en-1"><h3><span class="n">1</span>Agreement</h3>
+      <p>These Terms of Service ("Terms") are an agreement between you and the developer of Phantom Bot ("we", "us"). They cover Phantom Bot, any custom bot created through its Bot Personalizer feature, its commands, buttons, web pages (such as the verification page) and related services (together, the "Service").</p>
+      <p>By adding the bot to a server, using any of its commands or features, or staying in a server where it runs, you agree to these Terms. If you do not agree, do not use the Service, and server admins should remove the bot.</p>
+      <p>You must also follow <a href="https://discord.com/terms">Discord's Terms of Service</a> and <a href="https://discord.com/guidelines">Community Guidelines</a>. If anything here conflicts with Discord's terms, Discord's terms come first. Phantom Bot is an independent project and is <b>not affiliated with, endorsed by or sponsored by Discord Inc.</b></p>
+    </section>
+
+    <section id="en-2"><h3><span class="n">2</span>Eligibility</h3>
+      <p>You must be old enough to use Discord in your country (at least 13 years old, or older where local law requires) and allowed to use Discord. If you are under the age of majority where you live, a parent or guardian should review these Terms with you.</p>
+    </section>
+
+    <section id="en-3"><h3><span class="n">3</span>The service</h3>
+      <p>Phantom Bot is a multipurpose Discord bot. Its features include moderation and logging, AutoMod and anti-raid / anti-nuke protection, verification, tickets and modmail, levels and leaderboards, an economy with virtual items, giveaways, polls, welcome messages, notifications from other platforms, music playback, AI chat, translation, prayer time announcements, security audits and server statistics. Features may be added, changed, limited or removed at any time, with or without notice.</p>
+      <p>The Service is provided free of charge at this time.</p>
+    </section>
+
+    <section id="en-4"><h3><span class="n">4</span>Acceptable use</h3>
+      <p>You agree not to:</p>
+      <ul>
+        <li>use the Service to break any law or Discord's Terms of Service, Community Guidelines or Developer Policy;</li>
+        <li>harass, threaten, dox, impersonate or harm other people, or post illegal, sexual content involving minors, hateful or violent content;</li>
+        <li>spam commands, flood the bot, or try to overload, crash or slow it down;</li>
+        <li>find or use bugs, exploits or security holes, or try to get around cooldowns, limits, permissions, verification or bans. If you find a security problem, report it to us privately instead;</li>
+        <li>use the bot to mass-mention, raid, nuke, mass-DM or scam people, or to share phishing or malware links;</li>
+        <li>abuse anonymous features (such as confessions) to bully, threaten or expose anyone;</li>
+        <li>copy, reverse engineer, resell or rent the Service, or present it as your own;</li>
+        <li>collect, scrape or sell data from the Service or from Discord through the bot;</li>
+        <li>use the AI features to create harmful, illegal or deceptive content, or to get around their safety limits.</li>
+      </ul>
+      <p>We may limit, block or remove any user or server that breaks these rules.</p>
+    </section>
+
+    <section id="en-5"><h3><span class="n">5</span>Server admins</h3>
+      <p>Server owners and admins decide how the bot is set up and used in their server, including logs, AutoMod rules, honeypot channels, automatic punishments, verification, role rewards and what members can see. By adding the bot, admins agree to:</p>
+      <ul>
+        <li>give the bot only the permissions it needs, and keep their own staff accounts secure (two-factor authentication is strongly recommended);</li>
+        <li>tell their members about features that record or check activity (such as message logs, moderation logs, verification and staff-visible confession logs), for example in their server rules;</li>
+        <li>follow the law and Discord's rules for their community;</li>
+        <li>take responsibility for moderation decisions made by their staff or by settings they chose.</li>
+      </ul>
+      <p class="note">We do not moderate individual servers. Questions about a ban, warn, mute or other action in a server should go to that server's staff, not to us.</p>
+    </section>
+
+    <section id="en-6"><h3><span class="n">6</span>Custom bots (Bot Personalizer)</h3>
+      <p>The Service can run your own Discord application ("custom bot") with Phantom Bot's features. If you add a custom bot:</p>
+      <ul>
+        <li>you confirm you own the Discord application, or are allowed to use it, and that it follows Discord's Developer Terms of Service and Developer Policy;</li>
+        <li>you give us its bot token only so the Service can run it. The token is stored encrypted, is never shown to anyone, and is used for nothing else. You can remove the bot at any time, and you should reset the token in the Discord Developer Portal if you believe it was exposed;</li>
+        <li>you are responsible for your custom bot's name, avatar, profile and how it is used;</li>
+        <li>we may stop, restart or remove a custom bot that breaks these Terms or Discord's rules, or for technical reasons.</li>
+      </ul>
+    </section>
+
+    <section id="en-7"><h3><span class="n">7</span>Content</h3>
+      <p>You keep ownership of the content you submit (messages, images, embeds, forms, tags, confessions and so on). You give us a limited permission to store, process and display that content only as needed to provide the features you or your server use. We do not claim ownership of it and do not use it to train AI models.</p>
+      <p>Uploaded images must be your own or allowed for you to use. Images are checked and may be refused or re-encoded for safety. We may remove content that breaks these Terms.</p>
+    </section>
+
+    <section id="en-8"><h3><span class="n">8</span>Special features</h3>
+      <ul>
+        <li><b>Virtual items.</b> XP, levels, coins, items, badges and leaderboard places have no real-world value, cannot be bought, sold, traded or exchanged for money, and may be reset or changed.</li>
+        <li><b>AI chat.</b> AI answers are generated automatically by third-party AI providers and can be wrong, out of date or inappropriate. They are not professional advice. Do not share passwords or private personal information with the AI.</li>
+        <li><b>Verification.</b> A server may require web verification, which checks for alternate accounts and VPN or proxy use to protect the server. Details are in the <a href="privacy.html#en-4">Privacy Policy</a>.</li>
+        <li><b>Confessions.</b> Confessions are anonymous to other members, but server staff can see who sent them to prevent abuse.</li>
+        <li><b>Music.</b> Music is streamed from third-party platforms. Do not use the bot to share content you do not have the right to share.</li>
+        <li><b>Prayer times, translation, weather and similar tools</b> use outside data sources and are for general information only. Check official sources (for example JAKIM) when accuracy matters.</li>
+      </ul>
+    </section>
+
+    <section id="en-9"><h3><span class="n">9</span>Third-party services</h3>
+      <p>Some features use other services, such as Discord, YouTube, Spotify, Twitch, Reddit, AI providers, Google Translate or DeepL, Google Safe Browsing, VirusTotal, Open-Meteo, currency rate providers and api.waktusolat.app / JAKIM e-Solat. Your use of those services is governed by their own terms and privacy policies. We are not responsible for their content, availability or changes.</p>
+    </section>
+
+    <section id="en-10"><h3><span class="n">10</span>Paid features</h3>
+      <p>The Service is currently free. If paid or premium features are offered in the future, they will be sold through Discord's official monetization tools where required by Discord, and any extra terms (such as price and refunds) will be shown before you buy.</p>
+    </section>
+
+    <section id="en-11"><h3><span class="n">11</span>Ending access</h3>
+      <p>You can stop using the Service at any time by leaving servers that use it or, for admins, by removing the bot. We may suspend or end access for any user, server or custom bot, at any time, if we reasonably believe these Terms or Discord's rules were broken, to protect users or the Service, or if the Service is discontinued. Sections 7, 8, 12 and 13 continue to apply after access ends.</p>
+    </section>
+
+    <section id="en-12"><h3><span class="n">12</span>Disclaimers and limitation of liability</h3>
+      <p>The Service is provided <b>"as is" and "as available"</b>, without warranties of any kind. We do not promise that it will be always online, error-free, secure, or that it will catch every spam, scam or attack. Automated protection (AutoMod, honeypot, anti-raid, anti-nuke, link scanning) can make mistakes in both directions.</p>
+      <p>To the fullest extent the law allows, we are not liable for any indirect, incidental or consequential loss, or for loss of data, servers, messages, roles, virtual items or profits, arising from your use of, or inability to use, the Service. Nothing in these Terms limits any rights you have that cannot be limited under the law that applies to you.</p>
+    </section>
+
+    <section id="en-13"><h3><span class="n">13</span>Changes and governing law</h3>
+      <p>We may update these Terms. The date at the top shows the latest version. For important changes we will try to give notice, for example in the support server or the bot's profile. If you keep using the Service after a change takes effect, you accept the updated Terms.</p>
+      <p>These Terms are governed by the laws of Malaysia. If any part is found unenforceable, the rest still applies. The English version is the official one; if the Bahasa Melayu version differs, the English version prevails.</p>
+    </section>
+
+    <section id="en-14"><h3><span class="n">14</span>Contact</h3>
+      <p>For questions about these Terms, to report abuse, or to report a security problem, contact the developer through the official support server linked on Phantom Bot's Discord profile. Please do not post security problems publicly.</p>
+    </section>
+  </main>
+</div>
+
+<!-- ============================== BAHASA MELAYU ============================== -->
+<div data-lang="ms" lang="ms">
+  <div class="title">
+    <h1>Terma Perkhidmatan</h1>
+    <p class="meta">Untuk <b>Phantom Bot</b> (juga dikenali sebagai Shinichi Kudo Bot) dan custom bot yang dibuat dengannya. Berkuat kuasa <b>29 November 2026</b>. Dikendalikan oleh <b>Shinichi Kudo (Deduxion)</b>, Malaysia.</p>
+  </div>
+
+  <div class="glance">
+    <h2>Ringkasan</h2>
+    <p>Ringkasan ini untuk memudahkan. Terma penuh di bawah yang terpakai.</p>
+    <ul class="points">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12l5 5L20 6"/></svg><div><b>Guna bot bermakna anda setuju</b><span>dengan terma ini, serta Terma Perkhidmatan dan Garis Panduan Komuniti Discord.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><div><b>Had umur sama seperti Discord</b><span>Sekurang-kurangnya 13 tahun, atau umur minimum Discord di negara anda.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3Z"/></svg><div><b>Staff server urus moderasi</b><span>Admin pilih tetapan. Tanya staff server anda tentang ban, warn atau rayuan.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M12 5v14"/></svg><div><b>Jangan salah guna</b><span>Tiada spam, eksploit, raid, gangguan, atau guna bot untuk langgar peraturan Discord.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/></svg><div><b>Item maya tiada nilai sebenar</b><span>XP, level, syiling dan item kedai tidak boleh dijual atau ditukar dengan wang.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7v5l3 2"/></svg><div><b>Tiada jaminan sentiasa online</b><span>Bot disediakan "seadanya". Fitur boleh berubah atau dihentikan bila-bila masa.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h10M4 17h7"/></svg><div><b>Jawapan AI boleh salah</b><span>Jangan bergantung padanya untuk keputusan perubatan, undang-undang, kewangan atau keselamatan.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/></svg><div><b>Kami tidak menjual data anda</b><span>Apa yang disimpan dan sebabnya diterangkan dalam <a href="privacy.html#ms">Dasar Privasi</a>.</span></div></li>
+    </ul>
+  </div>
+
+  <nav class="toc scroll" aria-label="Bahagian">
+    <a href="#ms-1">Perjanjian</a><a href="#ms-2">Kelayakan</a><a href="#ms-3">Perkhidmatan</a><a href="#ms-4">Penggunaan</a><a href="#ms-5">Admin server</a><a href="#ms-6">Custom bot</a><a href="#ms-7">Kandungan</a><a href="#ms-8">Fitur khas</a><a href="#ms-9">Pihak ketiga</a><a href="#ms-10">Fitur berbayar</a><a href="#ms-11">Tamat akses</a><a href="#ms-12">Penafian</a><a href="#ms-13">Perubahan &amp; undang-undang</a><a href="#ms-14">Hubungi</a>
+  </nav>
+
+  <main>
+    <section id="ms-1"><h3><span class="n">1</span>Perjanjian</h3>
+      <p>Terma Perkhidmatan ini ("Terma") ialah perjanjian antara anda dan pembangun Phantom Bot ("kami"). Ia meliputi Phantom Bot, custom bot yang dibuat melalui fitur Bot Personalizer, command, butang, halaman web (seperti halaman verifikasi) dan perkhidmatan berkaitan (bersama-sama, "Perkhidmatan").</p>
+      <p>Dengan menambah bot ke server, menggunakan mana-mana command atau fiturnya, atau kekal dalam server yang menggunakannya, anda bersetuju dengan Terma ini. Jika anda tidak bersetuju, jangan gunakan Perkhidmatan, dan admin server patut membuang bot.</p>
+      <p>Anda juga mesti mematuhi <a href="https://discord.com/terms">Terma Perkhidmatan Discord</a> dan <a href="https://discord.com/guidelines">Garis Panduan Komuniti</a>. Jika ada percanggahan, terma Discord diutamakan. Phantom Bot ialah projek bebas dan <b>tidak bergabung dengan, disokong atau ditaja oleh Discord Inc.</b></p>
+    </section>
+
+    <section id="ms-2"><h3><span class="n">2</span>Kelayakan</h3>
+      <p>Anda mesti cukup umur untuk menggunakan Discord di negara anda (sekurang-kurangnya 13 tahun, atau lebih jika undang-undang tempatan menetapkan) dan dibenarkan menggunakan Discord. Jika anda di bawah umur dewasa di tempat anda, ibu bapa atau penjaga patut menyemak Terma ini bersama anda.</p>
+    </section>
+
+    <section id="ms-3"><h3><span class="n">3</span>Perkhidmatan</h3>
+      <p>Phantom Bot ialah bot Discord pelbagai guna. Fiturnya termasuk moderasi dan log, AutoMod dan perlindungan anti-raid / anti-nuke, verifikasi, ticket dan modmail, level dan leaderboard, ekonomi dengan item maya, giveaway, poll, mesej alu-aluan, notifikasi dari platform lain, muzik, AI chat, terjemahan, pengumuman waktu solat, audit keselamatan dan statistik server. Fitur boleh ditambah, diubah, dihadkan atau dibuang bila-bila masa, dengan atau tanpa notis.</p>
+      <p>Perkhidmatan ini percuma buat masa ini.</p>
+    </section>
+
+    <section id="ms-4"><h3><span class="n">4</span>Penggunaan yang dibenarkan</h3>
+      <p>Anda bersetuju untuk tidak:</p>
+      <ul>
+        <li>menggunakan Perkhidmatan untuk melanggar undang-undang atau Terma Perkhidmatan, Garis Panduan Komuniti atau Dasar Pembangun Discord;</li>
+        <li>mengganggu, mengugut, mendedahkan maklumat peribadi, menyamar atau mencederakan orang lain, atau menyiarkan kandungan haram, seksual melibatkan kanak-kanak, kebencian atau keganasan;</li>
+        <li>spam command, membanjiri bot, atau cuba membebankan, merosakkan atau melambatkannya;</li>
+        <li>mencari atau menggunakan pepijat, eksploit atau kelemahan keselamatan, atau cuba memintas cooldown, had, permission, verifikasi atau ban. Jika anda jumpa masalah keselamatan, laporkan kepada kami secara peribadi;</li>
+        <li>menggunakan bot untuk mention beramai-ramai, raid, nuke, DM beramai-ramai atau menipu, atau berkongsi link phishing atau malware;</li>
+        <li>menyalah guna fitur tanpa nama (seperti luahan) untuk membuli, mengugut atau mendedahkan sesiapa;</li>
+        <li>menyalin, menyahkod, menjual semula atau menyewakan Perkhidmatan, atau mengaku ia milik anda;</li>
+        <li>mengumpul, mengikis atau menjual data dari Perkhidmatan atau dari Discord melalui bot;</li>
+        <li>menggunakan fitur AI untuk menghasilkan kandungan berbahaya, haram atau menipu, atau memintas had keselamatannya.</li>
+      </ul>
+      <p>Kami boleh mengehadkan, menyekat atau membuang mana-mana pengguna atau server yang melanggar peraturan ini.</p>
+    </section>
+
+    <section id="ms-5"><h3><span class="n">5</span>Admin server</h3>
+      <p>Pemilik dan admin server menentukan cara bot disetup dan digunakan dalam server mereka, termasuk log, peraturan AutoMod, channel honeypot, hukuman automatik, verifikasi, ganjaran role dan apa yang member boleh lihat. Dengan menambah bot, admin bersetuju untuk:</p>
+      <ul>
+        <li>memberi bot permission yang diperlukan sahaja, dan menjaga keselamatan akaun staff (2FA sangat disyorkan);</li>
+        <li>memberitahu member tentang fitur yang merekod atau menyemak aktiviti (seperti log mesej, log moderasi, verifikasi dan log luahan yang boleh dilihat staff), contohnya dalam peraturan server;</li>
+        <li>mematuhi undang-undang dan peraturan Discord untuk komuniti mereka;</li>
+        <li>bertanggungjawab atas keputusan moderasi oleh staff mereka atau oleh tetapan yang mereka pilih.</li>
+      </ul>
+      <p class="note">Kami tidak memoderasi server individu. Soalan tentang ban, warn, mute atau tindakan lain dalam sesebuah server patut ditujukan kepada staff server itu, bukan kepada kami.</p>
+    </section>
+
+    <section id="ms-6"><h3><span class="n">6</span>Custom bot (Bot Personalizer)</h3>
+      <p>Perkhidmatan boleh menjalankan aplikasi Discord anda sendiri ("custom bot") dengan fitur Phantom Bot. Jika anda menambah custom bot:</p>
+      <ul>
+        <li>anda mengesahkan anda memiliki aplikasi Discord itu, atau dibenarkan menggunakannya, dan ia mematuhi Terma Perkhidmatan Pembangun dan Dasar Pembangun Discord;</li>
+        <li>anda memberi token bot kepada kami hanya supaya Perkhidmatan boleh menjalankannya. Token disimpan secara encrypted, tidak pernah ditunjukkan kepada sesiapa, dan tidak digunakan untuk tujuan lain. Anda boleh membuang bot bila-bila masa, dan patut reset token di Discord Developer Portal jika anda rasa ia terdedah;</li>
+        <li>anda bertanggungjawab atas nama, avatar, profil dan penggunaan custom bot anda;</li>
+        <li>kami boleh menghentikan, memulakan semula atau membuang custom bot yang melanggar Terma ini atau peraturan Discord, atau atas sebab teknikal.</li>
+      </ul>
+    </section>
+
+    <section id="ms-7"><h3><span class="n">7</span>Kandungan</h3>
+      <p>Anda kekal memiliki kandungan yang anda hantar (mesej, gambar, embed, borang, tag, luahan dan sebagainya). Anda memberi kami kebenaran terhad untuk menyimpan, memproses dan memaparkan kandungan itu hanya setakat yang perlu untuk fitur yang anda atau server anda gunakan. Kami tidak menuntut pemilikan dan tidak menggunakannya untuk melatih model AI.</p>
+      <p>Gambar yang dimuat naik mesti milik anda atau dibenarkan untuk anda gunakan. Gambar disemak dan boleh ditolak atau dikod semula demi keselamatan. Kami boleh membuang kandungan yang melanggar Terma ini.</p>
+    </section>
+
+    <section id="ms-8"><h3><span class="n">8</span>Fitur khas</h3>
+      <ul>
+        <li><b>Item maya.</b> XP, level, syiling, item, lencana dan kedudukan leaderboard tiada nilai sebenar, tidak boleh dibeli, dijual, didagangkan atau ditukar dengan wang, dan boleh direset atau diubah.</li>
+        <li><b>AI chat.</b> Jawapan AI dijana secara automatik oleh penyedia AI pihak ketiga dan boleh salah, lapuk atau tidak sesuai. Ia bukan nasihat profesional. Jangan kongsi kata laluan atau maklumat peribadi sulit dengan AI.</li>
+        <li><b>Verifikasi.</b> Sesebuah server boleh mewajibkan verifikasi web, yang menyemak akaun alt dan penggunaan VPN atau proksi untuk melindungi server. Butiran dalam <a href="privacy.html#ms-4">Dasar Privasi</a>.</li>
+        <li><b>Luahan.</b> Luahan adalah tanpa nama kepada member lain, tetapi staff server boleh melihat siapa yang menghantarnya untuk mengelak salah guna.</li>
+        <li><b>Muzik.</b> Muzik distrim dari platform pihak ketiga. Jangan guna bot untuk berkongsi kandungan yang anda tiada hak untuk kongsi.</li>
+        <li><b>Waktu solat, terjemahan, cuaca dan alat seumpamanya</b> menggunakan sumber data luar dan hanya untuk maklumat umum. Semak sumber rasmi (contohnya JAKIM) bila ketepatan penting.</li>
+      </ul>
+    </section>
+
+    <section id="ms-9"><h3><span class="n">9</span>Perkhidmatan pihak ketiga</h3>
+      <p>Sesetengah fitur menggunakan perkhidmatan lain, seperti Discord, YouTube, Spotify, Twitch, Reddit, penyedia AI, Google Translate atau DeepL, Google Safe Browsing, VirusTotal, Open-Meteo, penyedia kadar mata wang dan api.waktusolat.app / JAKIM e-Solat. Penggunaan perkhidmatan itu tertakluk kepada terma dan dasar privasi mereka sendiri. Kami tidak bertanggungjawab atas kandungan, ketersediaan atau perubahan mereka.</p>
+    </section>
+
+    <section id="ms-10"><h3><span class="n">10</span>Fitur berbayar</h3>
+      <p>Perkhidmatan ini percuma buat masa ini. Jika fitur berbayar atau premium ditawarkan pada masa depan, ia akan dijual melalui alat monetisasi rasmi Discord jika diwajibkan oleh Discord, dan sebarang terma tambahan (seperti harga dan bayaran balik) akan ditunjukkan sebelum anda membeli.</p>
+    </section>
+
+    <section id="ms-11"><h3><span class="n">11</span>Tamat akses</h3>
+      <p>Anda boleh berhenti menggunakan Perkhidmatan bila-bila masa dengan keluar dari server yang menggunakannya atau, bagi admin, dengan membuang bot. Kami boleh menggantung atau menamatkan akses mana-mana pengguna, server atau custom bot, bila-bila masa, jika kami percaya dengan munasabah Terma ini atau peraturan Discord dilanggar, untuk melindungi pengguna atau Perkhidmatan, atau jika Perkhidmatan dihentikan. Bahagian 7, 8, 12 dan 13 terus terpakai selepas akses tamat.</p>
+    </section>
+
+    <section id="ms-12"><h3><span class="n">12</span>Penafian dan had liabiliti</h3>
+      <p>Perkhidmatan disediakan <b>"seadanya" dan "mengikut ketersediaan"</b>, tanpa sebarang jaminan. Kami tidak menjanjikan ia sentiasa online, bebas ralat, selamat, atau akan menangkap setiap spam, penipuan atau serangan. Perlindungan automatik (AutoMod, honeypot, anti-raid, anti-nuke, imbasan link) boleh tersilap dalam kedua-dua arah.</p>
+      <p>Setakat yang dibenarkan undang-undang, kami tidak bertanggungjawab atas sebarang kerugian tidak langsung, sampingan atau berbangkit, atau kehilangan data, server, mesej, role, item maya atau keuntungan, akibat penggunaan atau ketidakupayaan menggunakan Perkhidmatan. Tiada apa dalam Terma ini mengehadkan hak anda yang tidak boleh dihadkan di bawah undang-undang yang terpakai kepada anda.</p>
+    </section>
+
+    <section id="ms-13"><h3><span class="n">13</span>Perubahan dan undang-undang</h3>
+      <p>Kami boleh mengemas kini Terma ini. Tarikh di atas menunjukkan versi terkini. Untuk perubahan penting, kami akan cuba memberi notis, contohnya dalam server sokongan atau profil bot. Jika anda terus menggunakan Perkhidmatan selepas perubahan berkuat kuasa, anda menerima Terma yang dikemas kini.</p>
+      <p>Terma ini tertakluk kepada undang-undang Malaysia. Jika mana-mana bahagian didapati tidak boleh dikuatkuasakan, bahagian lain tetap terpakai. Versi Bahasa Inggeris ialah versi rasmi; jika versi Bahasa Melayu berbeza, versi Bahasa Inggeris diutamakan.</p>
+    </section>
+
+    <section id="ms-14"><h3><span class="n">14</span>Hubungi</h3>
+      <p>Untuk soalan tentang Terma ini, melaporkan salah guna, atau melaporkan masalah keselamatan, hubungi pembangun melalui server sokongan rasmi yang dipautkan pada profil Discord Phantom Bot. Sila jangan siarkan masalah keselamatan secara terbuka.</p>
+    </section>
+  </main>
+</div>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>© 2021–2026 Shinichi Kudo (Deduxion). Phantom Bot is not affiliated with Discord Inc. "Discord" is a trademark of Discord Inc.</p>
+    <p>Phantom Bot: <a href="terms.html" data-keep>Terms of Service</a> · <a href="privacy.html" data-keep>Privacy Policy</a></p>
+    <p>Also read: <a href="https://discord.com/terms">Discord Terms of Service</a> · <a href="https://discord.com/guidelines">Discord Community Guidelines</a> · <a href="https://discord.com/privacy">Discord Privacy Policy</a></p>
+  </div>
+</footer>
+
+<script>
+{
+  const set = () => {
+    const ms = /^#ms(-|$)/.test(location.hash);
+    document.body.className = ms ? 'ms' : 'en';
+    document.documentElement.lang = ms ? 'ms' : 'en';
+    document.getElementById('l-en').setAttribute('aria-current', String(!ms));
+    document.getElementById('l-ms').setAttribute('aria-current', String(ms));
+  document.querySelectorAll('a[data-keep]').forEach(a=>a.href=a.getAttribute('href').split('#')[0]+(ms?'#ms':''));
+  };
+  window.addEventListener('hashchange', set);
+  set();
+}
+</script>
+</body>
+</html>

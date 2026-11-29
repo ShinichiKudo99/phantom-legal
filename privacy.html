@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phantom Bot Privacy Policy</title>
+<meta name="description" content="Privacy Policy for Phantom Bot (Shinichi Kudo Bot), a Discord bot.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal legal document, calm and easy to scan
+   IDEA a printed terms booklet: plain cover band, numbered clauses, margin summary
+   PICTURE "at a glance" panel: the eight things users most need to know
+   COLOUR white ground, near-black ink, one sober blue; night #101318
+   TYPE Inter Tight 600 headings + Inter body
+   LAYOUT title band, glance panel, then one reading column with a section index */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101318);--ink:light-dark(#14171c,#e9edf2);--soft:light-dark(#4b5563,#a8b0bb);--line:light-dark(#e3e6ea,#262b33);--blue:light-dark(#1f4fd8,#7aa2ff);--panel:light-dark(#f4f6fa,#161a21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,16px)}
+header{border-bottom:1px solid var(--line)}
+.top{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:20px 0}
+.brand{display:flex;align-items:center;gap:12px;font:600 17px/1.2 "Inter Tight",Inter,sans-serif}
+.brand svg{width:34px;height:34px;flex:none}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang a{display:inline-flex;align-items:center;min-height:38px;padding:0 16px;border-radius:999px;text-decoration:none;color:var(--soft);font-weight:500;font-size:15px}
+.lang a[aria-current=true]{background:var(--ink);color:var(--bg)}
+.title{padding:clamp(28px,5vw,56px) 0 clamp(24px,4vw,40px)}
+h1{font:700 clamp(32px,5vw,48px)/1.05 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+.meta{color:var(--soft);margin:0;font-size:15.5px}
+.meta b{color:var(--ink);font-weight:600}
+.glance{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,32px);margin:0 0 clamp(28px,4vw,48px)}
+.glance h2{margin:0 0 6px;font:600 22px/1.2 "Inter Tight",Inter,sans-serif}
+.glance>p{margin:0 0 18px;color:var(--soft)}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px 28px;margin:0;padding:0;list-style:none}
+.points li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start}
+.points svg{width:28px;height:28px;color:var(--blue)}
+.points b{display:block;font-weight:600}
+.points span{color:var(--soft);font-size:15px;line-height:1.5}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px 18px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:8px;font-size:15px}
+nav.toc a{text-decoration:none;color:var(--soft);padding:6px 0}
+nav.toc a:hover{color:var(--blue)}
+@media(min-width:900px){nav.toc{position:sticky;top:0;background:var(--bg);z-index:2}}
+main section{padding:26px 0 6px;border-bottom:1px solid var(--line)}
+main section:last-of-type{border-bottom:0}
+h3{font:600 21px/1.25 "Inter Tight",Inter,sans-serif;margin:0 0 10px;display:flex;gap:12px}
+h3 .n{color:var(--blue);min-width:1.6em}
+main p,main li{max-width:70ch}
+main ul{padding-left:1.2em}
+main li{margin:4px 0}
+.note{border-left:3px solid var(--blue);padding:4px 0 4px 14px;color:var(--soft);margin:14px 0}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 48px;color:var(--soft);font-size:15px}
+footer p{margin:6px 0;max-width:80ch}
+[data-lang]{display:none}
+body.en [data-lang=en],body.ms [data-lang=ms]{display:block}
+.docs{display:flex;gap:20px;font-size:15px;margin-left:auto}.docs a{color:var(--soft);text-decoration:none;padding:8px 0}.docs a[aria-current=page]{color:var(--ink);font-weight:600;box-shadow:inset 0 -2px var(--blue)}
+</style>
+</head>
+<body class="en">
+<header>
+  <div class="wrap top">
+    <div class="brand">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#1f4fd8"/><path d="M17 7c-5 0-8.5 3.6-8.5 8.6V27l2.8-2.2 2.9 2.2 2.8-2.2 2.8 2.2 2.9-2.2 2.8 2.2V15.6C25.5 10.6 22 7 17 7Z" fill="#fff"/><circle cx="13.6" cy="16" r="1.9" fill="#1f4fd8"/><circle cx="20.4" cy="16" r="1.9" fill="#1f4fd8"/></svg>
+      Phantom Bot
+    </div>
+    <nav class="docs" aria-label="Documents"><a href="terms.html" data-keep>Terms</a><a href="privacy.html" data-keep aria-current="page">Privacy</a></nav>
+    <div class="lang" role="group" aria-label="Language / Bahasa">
+      <a href="#en" id="l-en" aria-current="true">English</a>
+      <a href="#ms" id="l-ms" aria-current="false">Bahasa Melayu</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+<!-- ============================== ENGLISH ============================== -->
+<div data-lang="en">
+  <div class="title">
+    <h1>Privacy Policy</h1>
+    <p class="meta">For <b>Phantom Bot</b> (also called Shinichi Kudo Bot), the custom bots created with it and its verification web page. Effective <b>29 November 2026</b>. Operated by <b>Shinichi Kudo (Deduxion)</b>, Malaysia.</p>
+  </div>
+
+  <div class="glance">
+    <h2>At a glance</h2>
+    <p>This summary is for convenience. The full policy below is what applies.</p>
+    <ul class="points">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/></svg><div><b>We never sell your data</b><span>No ads, no data brokers, and your data is not used to train AI models.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v12H4z"/><path d="M4 8l8 6 8-6"/></svg><div><b>Messages are checked, not kept</b><span>The bot reads messages to run AutoMod, levels and commands. It does not save normal chat history.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><div><b>Mostly Discord IDs</b><span>We store IDs, settings and the records each feature needs, such as XP, warns or tickets.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3Z"/></svg><div><b>Verification uses hashes</b><span>If a server turns on web verification, your IP address and device ID are stored only as one-way hashes.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h10M4 17h7"/></svg><div><b>Some text goes to other services</b><span>For example AI questions to an AI provider, or links to a malware scanner. Only when you use that feature.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg><div><b>You can ask for deletion</b><span>Contact us and we delete your data, or your server's data, within 30 days.</span></div></li>
+    </ul>
+  </div>
+
+  <nav class="toc scroll" aria-label="Sections">
+    <a href="#en-1">Scope</a><a href="#en-2">What we collect</a><a href="#en-3">Message content</a><a href="#en-4">Verification</a><a href="#en-5">How we use data</a><a href="#en-6">Sharing</a><a href="#en-7">Retention</a><a href="#en-8">Security</a><a href="#en-9">Your choices</a><a href="#en-10">Server admins</a><a href="#en-11">Children</a><a href="#en-12">Changes</a><a href="#en-13">Contact</a>
+  </nav>
+
+  <main>
+    <section id="en-1"><h3><span class="n">1</span>Scope</h3>
+      <p>This Privacy Policy explains what information Phantom Bot ("we", "us", the "Service") collects, why, how long it is kept, who it is shared with and how you can have it deleted. It covers Phantom Bot, any custom bot created through its Bot Personalizer feature, and the bot's verification web page. It should be read with our <a href="terms.html">Terms of Service</a>.</p>
+      <p>Discord itself collects data under its own <a href="https://discord.com/privacy">Privacy Policy</a>. We only receive what Discord's API gives a bot in the servers where it is added, and what you choose to send to it.</p>
+    </section>
+
+    <section id="en-2"><h3><span class="n">2</span>What we collect</h3>
+      <p>The bot stores only what a feature needs to work. Most features are switched on by server admins, so what is stored about you depends on the servers you are in.</p>
+      <ul>
+        <li><b>Discord identifiers.</b> User, server, channel, role and message IDs, and in some places your username or nickname at the time.</li>
+        <li><b>Server settings.</b> The configuration admins choose (channels, roles, messages, AutoMod rules, embeds and so on).</li>
+        <li><b>Moderation records.</b> Warns, mutes, bans, kicks, timeouts, cases, staff notes, reports, appeals and the reasons given, plus role and nickname data saved by role persistence so they can be restored if you rejoin.</li>
+        <li><b>Levels and economy.</b> XP, level, season XP, coins, inventory, achievements, rank card background and colour, and daily message counts used for activity statistics (counts only, not the messages).</li>
+        <li><b>Things you create or submit.</b> Tickets and modmail thread references, form and staff application answers, suggestions and votes, polls, giveaway entries, custom commands, reminders, AFK messages, birthdays, music playlists and confessions.</li>
+        <li><b>Confessions.</b> The confession text and the ID of the person who sent it. The author is hidden from members, but server staff with the right permission can reveal or delete it to handle abuse.</li>
+        <li><b>Invites and staff activity.</b> Which invite a member joined with, and counts of staff actions such as moderation and modmail replies.</li>
+        <li><b>Custom bots.</b> The bot token you provide (stored encrypted), the bot's profile settings and who owns it.</li>
+        <li><b>Security data.</b> Verification hashes (section 4), perceptual hashes of images that staff have marked as scams, and link scan results kept briefly in a cache.</li>
+        <li><b>Technical logs.</b> Error and activity logs from the bot program, which can contain IDs and command names. Tokens and API keys are removed before logs are written.</li>
+      </ul>
+      <p class="note">We do not collect your email address, phone number, payment details, real name or Discord password.</p>
+    </section>
+
+    <section id="en-3"><h3><span class="n">3</span>Message content</h3>
+      <p>The bot uses Discord's Message Content access only to provide features in servers that use them: AutoMod and anti-spam filters, phishing and malware link checks, honeypot channels, levels, counting games, sticky messages, auto-responses and custom commands.</p>
+      <ul>
+        <li>Normal chat messages are checked as they arrive and are <b>not saved</b> in our database.</li>
+        <li>If a server turns on message logs or ticket transcripts, copies of edited or deleted messages or ticket conversations are posted to a channel chosen by the server admins, or sent by DM. They are kept by Discord in that channel, not by us.</li>
+        <li>When you use the AI chat feature, the last 8 messages of the conversation in that channel are kept in memory for up to 30 minutes so the bot can follow the conversation. They are never written to disk.</li>
+      </ul>
+    </section>
+
+    <section id="en-4"><h3><span class="n">4</span>Web verification</h3>
+      <p>Some servers ask new members to verify through a web page to block alternate accounts and raids. If you use it:</p>
+      <ul>
+        <li>The page reads your <b>IP address</b> and sets a random <b>device ID</b> (a cookie and browser storage item named <code>pv_d</code>, kept up to 2 years) so the same device can be recognised.</li>
+        <li>Both are stored only as <b>keyed one-way hashes</b> (HMAC), together with whether the connection looks mobile and the country. Your raw IP address is never written to our database. It is held in memory only briefly for the check.</li>
+        <li>To detect VPNs and proxies, your IP address is sent to an IP lookup service: <a href="https://proxycheck.io/privacy">proxycheck.io</a> if the operator has set a key, otherwise <a href="https://ip-api.com/docs/legal">ip-api.com</a>.</li>
+        <li>The hashes are compared only within the same server, to flag accounts that verified from the same device or network. Server staff see the result (for example "possible alt of @user"), not your IP address.</li>
+      </ul>
+    </section>
+
+    <section id="en-5"><h3><span class="n">5</span>How we use data</h3>
+      <ul>
+        <li>To run the features you or your server admins use, and to show results such as leaderboards, statistics and logs.</li>
+        <li>To keep servers safe: moderation, spam and raid protection, scam and malware detection, and alt account checks.</li>
+        <li>To fix bugs, prevent abuse of the bot and keep it running.</li>
+      </ul>
+      <p>We do <b>not</b> sell, rent or trade personal data, show ads, build profiles for advertising, or use your data or messages to train AI or machine learning models. We do not combine your data with information from outside Discord to identify you.</p>
+    </section>
+
+    <section id="en-6"><h3><span class="n">6</span>Sharing with other services</h3>
+      <p>Some features need another service. Data is sent only when that feature is used, and only what it needs:</p>
+      <ul>
+        <li><b>Discord</b>, to run the bot at all.</li>
+        <li><b>AI providers</b> (such as Groq, Google Gemini, OpenRouter or OpenAI, depending on how the operator set the bot up): your question and the short conversation context, when you use AI chat. Do not share private information in AI questions.</li>
+        <li><b>Translation</b> (DeepL, Google Translate or MyMemory): the text you ask to translate.</li>
+        <li><b>Link safety</b> (Google Safe Browsing, VirusTotal): links posted in servers with link scanning turned on. Not who posted them.</li>
+        <li><b>IP lookup</b> (proxycheck.io or ip-api.com): your IP address during web verification only.</li>
+        <li><b>Music and notifications</b> (YouTube, Spotify, Twitch, Reddit, X, Kick): search terms and the channel names server admins follow.</li>
+        <li><b>Information tools</b> (Open-Meteo for weather, currency rate providers, api.waktusolat.app and JAKIM e-Solat for prayer times): the place, currency or zone you ask about.</li>
+      </ul>
+      <p>These services handle data under their own privacy policies. We may also disclose information if the law requires it, or to Discord's Trust &amp; Safety team to report a serious violation of Discord's rules.</p>
+    </section>
+
+    <section id="en-7"><h3><span class="n">7</span>How long we keep data</h3>
+      <ul>
+        <li><b>Server data</b> (settings, levels, moderation records and the rest) is kept while it is needed for the server, until staff remove it with the bot's commands, or until a deletion request.</li>
+        <li><b>When the bot is removed from a server</b>, that server's data is not deleted straight away, so settings come back if the bot is re-added. The server owner can ask us to delete it (section 9).</li>
+        <li><b>Role persistence and season data</b> are cleaned up automatically on a daily schedule once they expire.</li>
+        <li><b>AI chat context</b>: up to 30 minutes, in memory only.</li>
+        <li><b>Link scan cache</b>: about 6 hours.</li>
+        <li><b>Technical logs</b>: 7 days.</li>
+        <li><b>Database backups</b>: the 7 most recent are kept. Data deleted from the database disappears from backups as older backups are replaced.</li>
+      </ul>
+    </section>
+
+    <section id="en-8"><h3><span class="n">8</span>Security</h3>
+      <p>Data is stored on servers controlled or rented by the operator. Custom bot tokens are encrypted, verification data is hashed with a secret key, and tokens and API keys are removed from logs. Access is limited to the operator. No system is perfectly secure, so if we learn of a breach that affects you, we will tell affected server owners through Discord as soon as we reasonably can.</p>
+    </section>
+
+    <section id="en-9"><h3><span class="n">9</span>Your choices and rights</h3>
+      <ul>
+        <li><b>Use less.</b> You can avoid optional features such as AI chat, confessions or the economy, and you can leave any server that uses the bot.</li>
+        <li><b>Ask for access or deletion.</b> You can ask for a copy of the data we hold about your Discord account, or for it to be deleted. Server owners can ask for all data for their server to be deleted. We reply within 30 days. We may need you to prove you own the account or server, for example by sending the request from that Discord account.</li>
+        <li><b>What may be kept.</b> Moderation records that a server needs for safety (for example a ban reason) are the server's records. We will usually ask that server's staff first, and may keep the minimum needed to stop abuse.</li>
+        <li><b>Privacy laws.</b> Depending on where you live, laws such as Malaysia's Personal Data Protection Act 2010 or the GDPR may give you more rights. Contact us to use them.</li>
+      </ul>
+    </section>
+
+    <section id="en-10"><h3><span class="n">10</span>Server admins and custom bot owners</h3>
+      <p>Admins decide which features are turned on in their server and are responsible for telling their members, for example in their server rules, when they use features like message logs, verification or confessions. Owners of custom bots run their bot under these same policies and must not use it to collect members' data for other purposes.</p>
+    </section>
+
+    <section id="en-11"><h3><span class="n">11</span>Children</h3>
+      <p>The Service is not meant for anyone under 13, or under the minimum age to use Discord where they live. We do not knowingly collect data from children below that age. If you believe a child's data is held by the bot, contact us and we will delete it.</p>
+    </section>
+
+    <section id="en-12"><h3><span class="n">12</span>Changes</h3>
+      <p>We may update this policy when features change. The date at the top shows the current version. For important changes we will try to give notice, for example in the support server or on the bot's profile. The English version is the official one; if the Bahasa Melayu version differs, the English version applies.</p>
+    </section>
+
+    <section id="en-13"><h3><span class="n">13</span>Contact</h3>
+      <p>For privacy questions, access or deletion requests, contact the developer through the official support server linked on Phantom Bot's Discord profile.</p>
+    </section>
+  </main>
+</div>
+
+<!-- ============================== BAHASA MELAYU ============================== -->
+<div data-lang="ms">
+  <div class="title">
+    <h1>Dasar Privasi</h1>
+    <p class="meta">Untuk <b>Phantom Bot</b> (juga dikenali sebagai Shinichi Kudo Bot), custom bot yang dicipta dengannya dan halaman web verifikasinya. Berkuat kuasa <b>29 November 2026</b>. Dikendalikan oleh <b>Shinichi Kudo (Deduxion)</b>, Malaysia.</p>
+  </div>
+
+  <div class="glance">
+    <h2>Ringkasan</h2>
+    <p>Ringkasan ini untuk memudahkan. Dasar penuh di bawah ialah yang terpakai.</p>
+    <ul class="points">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="10" rx="2"/></svg><div><b>Kami tidak pernah menjual data anda</b><span>Tiada iklan, tiada broker data, dan data anda tidak digunakan untuk melatih model AI.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v12H4z"/><path d="M4 8l8 6 8-6"/></svg><div><b>Mesej disemak, bukan disimpan</b><span>Bot membaca mesej untuk AutoMod, level dan command. Sejarah chat biasa tidak disimpan.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><div><b>Kebanyakannya ID Discord</b><span>Kami simpan ID, tetapan dan rekod yang diperlukan setiap fitur, seperti XP, warn atau tiket.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3Z"/></svg><div><b>Verifikasi guna hash</b><span>Jika server mengaktifkan verifikasi web, alamat IP dan ID peranti anda disimpan sebagai hash sehala sahaja.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h10M4 17h7"/></svg><div><b>Sesetengah teks dihantar ke perkhidmatan lain</b><span>Contohnya soalan AI ke penyedia AI, atau link ke pengimbas malware. Hanya bila anda guna fitur itu.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg><div><b>Anda boleh minta padam</b><span>Hubungi kami dan kami padam data anda, atau data server anda, dalam masa 30 hari.</span></div></li>
+    </ul>
+  </div>
+
+  <nav class="toc scroll" aria-label="Bahagian">
+    <a href="#ms-1">Skop</a><a href="#ms-2">Data dikumpul</a><a href="#ms-3">Kandungan mesej</a><a href="#ms-4">Verifikasi</a><a href="#ms-5">Penggunaan data</a><a href="#ms-6">Perkongsian</a><a href="#ms-7">Tempoh simpanan</a><a href="#ms-8">Keselamatan</a><a href="#ms-9">Pilihan anda</a><a href="#ms-10">Admin server</a><a href="#ms-11">Kanak-kanak</a><a href="#ms-12">Perubahan</a><a href="#ms-13">Hubungi</a>
+  </nav>
+
+  <main>
+    <section id="ms-1"><h3><span class="n">1</span>Skop</h3>
+      <p>Dasar Privasi ini menerangkan maklumat yang dikumpul oleh Phantom Bot ("kami", "Perkhidmatan"), sebabnya, berapa lama disimpan, dengan siapa dikongsi dan bagaimana anda boleh memintanya dipadam. Ia meliputi Phantom Bot, mana-mana custom bot yang dicipta melalui fitur Bot Personalizer, dan halaman web verifikasi bot. Baca bersama <a href="terms.html#ms">Terma Perkhidmatan</a> kami.</p>
+      <p>Discord sendiri mengumpul data di bawah <a href="https://discord.com/privacy">Dasar Privasi</a> mereka. Kami hanya menerima apa yang API Discord berikan kepada bot dalam server di mana ia ditambah, dan apa yang anda pilih untuk hantar kepadanya.</p>
+    </section>
+
+    <section id="ms-2"><h3><span class="n">2</span>Data yang dikumpul</h3>
+      <p>Bot hanya menyimpan apa yang diperlukan oleh sesuatu fitur. Kebanyakan fitur diaktifkan oleh admin server, jadi data yang disimpan tentang anda bergantung pada server yang anda sertai.</p>
+      <ul>
+        <li><b>ID Discord.</b> ID pengguna, server, channel, role dan mesej, dan di sesetengah tempat nama pengguna atau nickname anda pada masa itu.</li>
+        <li><b>Tetapan server.</b> Konfigurasi yang dipilih admin (channel, role, mesej, peraturan AutoMod, embed dan lain-lain).</li>
+        <li><b>Rekod moderasi.</b> Warn, mute, ban, kick, timeout, kes, nota staff, laporan, rayuan dan sebab yang diberi, serta data role dan nickname yang disimpan oleh fitur role kekal supaya boleh dipulihkan jika anda masuk semula.</li>
+        <li><b>Level dan ekonomi.</b> XP, level, XP musim, syiling, inventori, pencapaian, latar dan warna rank card, dan kiraan mesej harian untuk statistik aktiviti (kiraan sahaja, bukan mesej).</li>
+        <li><b>Benda yang anda cipta atau hantar.</b> Rujukan tiket dan modmail, jawapan borang dan permohonan staff, cadangan dan undi, poll, penyertaan giveaway, custom command, peringatan, mesej AFK, hari jadi, playlist muzik dan confession.</li>
+        <li><b>Confession.</b> Teks confession dan ID pengirim. Pengirim disembunyikan daripada ahli, tetapi staff server yang mempunyai kebenaran boleh mendedahkan atau memadamnya untuk menangani salah guna.</li>
+        <li><b>Invite dan aktiviti staff.</b> Invite yang digunakan ahli untuk masuk, dan kiraan tindakan staff seperti moderasi dan balasan modmail.</li>
+        <li><b>Custom bot.</b> Token bot yang anda berikan (disimpan dalam bentuk terenkripsi), tetapan profil bot dan pemiliknya.</li>
+        <li><b>Data keselamatan.</b> Hash verifikasi (bahagian 4), hash persepsi gambar yang ditanda oleh staff sebagai scam, dan keputusan imbasan link yang disimpan sebentar dalam cache.</li>
+        <li><b>Log teknikal.</b> Log ralat dan aktiviti program bot, yang boleh mengandungi ID dan nama command. Token dan API key dibuang sebelum log ditulis.</li>
+      </ul>
+      <p class="note">Kami tidak mengumpul alamat emel, nombor telefon, maklumat pembayaran, nama sebenar atau kata laluan Discord anda.</p>
+    </section>
+
+    <section id="ms-3"><h3><span class="n">3</span>Kandungan mesej</h3>
+      <p>Bot menggunakan akses Message Content Discord hanya untuk menyediakan fitur dalam server yang menggunakannya: AutoMod dan penapis spam, semakan link phishing dan malware, channel honeypot, level, permainan counting, sticky message, auto-respon dan custom command.</p>
+      <ul>
+        <li>Mesej chat biasa disemak semasa ia masuk dan <b>tidak disimpan</b> dalam pangkalan data kami.</li>
+        <li>Jika server mengaktifkan log mesej atau transkrip tiket, salinan mesej yang diedit atau dipadam atau perbualan tiket dihantar ke channel yang dipilih admin server, atau melalui DM. Ia disimpan oleh Discord dalam channel itu, bukan oleh kami.</li>
+        <li>Bila anda guna fitur AI chat, 8 mesej terakhir perbualan dalam channel itu disimpan dalam memori sehingga 30 minit supaya bot boleh mengikut perbualan. Ia tidak pernah ditulis ke cakera.</li>
+      </ul>
+    </section>
+
+    <section id="ms-4"><h3><span class="n">4</span>Verifikasi web</h3>
+      <p>Sesetengah server meminta ahli baru membuat verifikasi melalui halaman web untuk menyekat akaun alt dan raid. Jika anda menggunakannya:</p>
+      <ul>
+        <li>Halaman itu membaca <b>alamat IP</b> anda dan menetapkan <b>ID peranti</b> rawak (cookie dan item storan pelayar bernama <code>pv_d</code>, disimpan sehingga 2 tahun) supaya peranti yang sama boleh dikenali.</li>
+        <li>Kedua-duanya disimpan hanya sebagai <b>hash sehala berkunci</b> (HMAC), bersama maklumat sama ada sambungan kelihatan mudah alih dan negara. Alamat IP sebenar anda tidak pernah ditulis ke pangkalan data kami. Ia hanya dipegang dalam memori sebentar untuk semakan.</li>
+        <li>Untuk mengesan VPN dan proksi, alamat IP anda dihantar ke perkhidmatan semakan IP: <a href="https://proxycheck.io/privacy">proxycheck.io</a> jika operator menetapkan key, jika tidak <a href="https://ip-api.com/docs/legal">ip-api.com</a>.</li>
+        <li>Hash hanya dibandingkan dalam server yang sama, untuk menanda akaun yang membuat verifikasi dari peranti atau rangkaian yang sama. Staff server melihat keputusannya (contohnya "mungkin alt kepada @user"), bukan alamat IP anda.</li>
+      </ul>
+    </section>
+
+    <section id="ms-5"><h3><span class="n">5</span>Cara kami menggunakan data</h3>
+      <ul>
+        <li>Untuk menjalankan fitur yang anda atau admin server anda gunakan, dan menunjukkan keputusan seperti leaderboard, statistik dan log.</li>
+        <li>Untuk menjaga keselamatan server: moderasi, perlindungan spam dan raid, pengesanan scam dan malware, dan semakan akaun alt.</li>
+        <li>Untuk membaiki bug, mencegah salah guna bot dan memastikan ia terus berjalan.</li>
+      </ul>
+      <p>Kami <b>tidak</b> menjual, menyewa atau menukar data peribadi, menunjukkan iklan, membina profil untuk iklan, atau menggunakan data atau mesej anda untuk melatih model AI atau machine learning. Kami tidak menggabungkan data anda dengan maklumat dari luar Discord untuk mengenal pasti anda.</p>
+    </section>
+
+    <section id="ms-6"><h3><span class="n">6</span>Perkongsian dengan perkhidmatan lain</h3>
+      <p>Sesetengah fitur memerlukan perkhidmatan lain. Data hanya dihantar bila fitur itu digunakan, dan hanya apa yang diperlukan:</p>
+      <ul>
+        <li><b>Discord</b>, untuk menjalankan bot.</li>
+        <li><b>Penyedia AI</b> (seperti Groq, Google Gemini, OpenRouter atau OpenAI, bergantung pada tetapan operator): soalan anda dan konteks perbualan pendek, bila anda guna AI chat. Jangan kongsi maklumat peribadi dalam soalan AI.</li>
+        <li><b>Terjemahan</b> (DeepL, Google Translate atau MyMemory): teks yang anda minta diterjemah.</li>
+        <li><b>Keselamatan link</b> (Google Safe Browsing, VirusTotal): link yang dihantar dalam server yang mengaktifkan imbasan link. Bukan siapa yang menghantarnya.</li>
+        <li><b>Semakan IP</b> (proxycheck.io atau ip-api.com): alamat IP anda semasa verifikasi web sahaja.</li>
+        <li><b>Muzik dan notifikasi</b> (YouTube, Spotify, Twitch, Reddit, X, Kick): kata carian dan nama channel yang diikuti admin server.</li>
+        <li><b>Alat maklumat</b> (Open-Meteo untuk cuaca, penyedia kadar mata wang, api.waktusolat.app dan JAKIM e-Solat untuk waktu solat): tempat, mata wang atau zon yang anda tanya.</li>
+      </ul>
+      <p>Perkhidmatan ini mengendalikan data di bawah dasar privasi mereka sendiri. Kami juga boleh mendedahkan maklumat jika diwajibkan undang-undang, atau kepada pasukan Trust &amp; Safety Discord untuk melaporkan pelanggaran serius peraturan Discord.</p>
+    </section>
+
+    <section id="ms-7"><h3><span class="n">7</span>Tempoh simpanan data</h3>
+      <ul>
+        <li><b>Data server</b> (tetapan, level, rekod moderasi dan lain-lain) disimpan selagi diperlukan oleh server, sehingga staff membuangnya dengan command bot, atau sehingga ada permintaan padam.</li>
+        <li><b>Bila bot dibuang dari server</b>, data server itu tidak dipadam serta-merta, supaya tetapan kembali jika bot ditambah semula. Pemilik server boleh meminta kami memadamnya (bahagian 9).</li>
+        <li><b>Data role kekal dan musim</b> dibersihkan secara automatik setiap hari selepas tamat tempoh.</li>
+        <li><b>Konteks AI chat</b>: sehingga 30 minit, dalam memori sahaja.</li>
+        <li><b>Cache imbasan link</b>: lebih kurang 6 jam.</li>
+        <li><b>Log teknikal</b>: 7 hari.</li>
+        <li><b>Backup pangkalan data</b>: 7 yang terkini disimpan. Data yang dipadam dari pangkalan data akan hilang dari backup apabila backup lama diganti.</li>
+      </ul>
+    </section>
+
+    <section id="ms-8"><h3><span class="n">8</span>Keselamatan</h3>
+      <p>Data disimpan pada server yang dikawal atau disewa oleh operator. Token custom bot dienkripsi, data verifikasi di-hash dengan kunci rahsia, dan token serta API key dibuang dari log. Akses dihadkan kepada operator. Tiada sistem yang selamat sepenuhnya, jadi jika kami mendapati berlaku pelanggaran data yang menjejaskan anda, kami akan memberitahu pemilik server yang terjejas melalui Discord secepat yang munasabah.</p>
+    </section>
+
+    <section id="ms-9"><h3><span class="n">9</span>Pilihan dan hak anda</h3>
+      <ul>
+        <li><b>Kurangkan penggunaan.</b> Anda boleh mengelak fitur pilihan seperti AI chat, confession atau ekonomi, dan anda boleh keluar dari mana-mana server yang menggunakan bot.</li>
+        <li><b>Minta salinan atau padam.</b> Anda boleh meminta salinan data yang kami simpan tentang akaun Discord anda, atau memintanya dipadam. Pemilik server boleh meminta semua data server mereka dipadam. Kami membalas dalam masa 30 hari. Kami mungkin perlu anda membuktikan anda pemilik akaun atau server, contohnya dengan menghantar permintaan dari akaun Discord itu.</li>
+        <li><b>Apa yang mungkin disimpan.</b> Rekod moderasi yang diperlukan server untuk keselamatan (contohnya sebab ban) ialah rekod server itu. Kami biasanya bertanya kepada staff server itu dahulu, dan mungkin menyimpan minimum yang diperlukan untuk menghalang salah guna.</li>
+        <li><b>Undang-undang privasi.</b> Bergantung pada tempat anda tinggal, undang-undang seperti Akta Perlindungan Data Peribadi 2010 Malaysia atau GDPR mungkin memberi anda hak tambahan. Hubungi kami untuk menggunakannya.</li>
+      </ul>
+    </section>
+
+    <section id="ms-10"><h3><span class="n">10</span>Admin server dan pemilik custom bot</h3>
+      <p>Admin menentukan fitur yang diaktifkan dalam server mereka dan bertanggungjawab memberitahu ahli, contohnya dalam peraturan server, bila mereka menggunakan fitur seperti log mesej, verifikasi atau confession. Pemilik custom bot menjalankan bot mereka di bawah dasar yang sama dan tidak boleh menggunakannya untuk mengumpul data ahli bagi tujuan lain.</p>
+    </section>
+
+    <section id="ms-11"><h3><span class="n">11</span>Kanak-kanak</h3>
+      <p>Perkhidmatan ini bukan untuk sesiapa di bawah umur 13 tahun, atau di bawah umur minimum untuk menggunakan Discord di tempat mereka. Kami tidak sengaja mengumpul data daripada kanak-kanak di bawah umur itu. Jika anda percaya data kanak-kanak disimpan oleh bot, hubungi kami dan kami akan memadamnya.</p>
+    </section>
+
+    <section id="ms-12"><h3><span class="n">12</span>Perubahan</h3>
+      <p>Kami boleh mengemas kini dasar ini apabila fitur berubah. Tarikh di atas menunjukkan versi terkini. Untuk perubahan penting, kami akan cuba memberi notis, contohnya dalam server sokongan atau profil bot. Versi Bahasa Inggeris ialah versi rasmi; jika versi Bahasa Melayu berbeza, versi Bahasa Inggeris diutamakan.</p>
+    </section>
+
+    <section id="ms-13"><h3><span class="n">13</span>Hubungi</h3>
+      <p>Untuk soalan privasi, permintaan salinan atau padam data, hubungi pembangun melalui server sokongan rasmi yang dipautkan pada profil Discord Phantom Bot.</p>
+    </section>
+  </main>
+</div>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>© 2021–2026 Shinichi Kudo (Deduxion). Phantom Bot is not affiliated with Discord Inc. "Discord" is a trademark of Discord Inc.</p>
+    <p>Phantom Bot: <a href="terms.html" data-keep>Terms of Service</a> · <a href="privacy.html" data-keep>Privacy Policy</a></p>
+    <p>Also read: <a href="https://discord.com/terms">Discord Terms of Service</a> · <a href="https://discord.com/guidelines">Discord Community Guidelines</a> · <a href="https://discord.com/privacy">Discord Privacy Policy</a></p>
+  </div>
+</footer>
+
+<script>
+{
+  const set = () => {
+    const ms = /^#ms(-|$)/.test(location.hash);
+    document.body.className = ms ? 'ms' : 'en';
+    document.documentElement.lang = ms ? 'ms' : 'en';
+    document.getElementById('l-en').setAttribute('aria-current', String(!ms));
+    document.getElementById('l-ms').setAttribute('aria-current', String(ms));
+  document.querySelectorAll('a[data-keep]').forEach(a=>a.href=a.getAttribute('href').split('#')[0]+(ms?'#ms':''));
+  };
+  window.addEventListener('hashchange', set);
+  set();
+}
+</script>
+</body>
+</html>
