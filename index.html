@@ -5,73 +5,75 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deduxion Legal</title>
 <meta name="description" content="Terms of Service and Privacy Policy for Deduxion (Shinichi Kudo Bot), a Discord bot.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE formal legal document, calm and easy to scan
-   IDEA a printed terms booklet: plain cover band, numbered clauses, margin summary
-   PICTURE "at a glance" panel: the eight things users most need to know
-   COLOUR white ground, near-black ink, one sober blue; night #101318
-   TYPE Inter Tight 600 headings + Inter body
-   LAYOUT title band, glance panel, then one reading column with a section index */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101318);--ink:light-dark(#14171c,#e9edf2);--soft:light-dark(#4b5563,#a8b0bb);--line:light-dark(#e3e6ea,#262b33);--blue:light-dark(#1f4fd8,#7aa2ff);--panel:light-dark(#f4f6fa,#161a21)}
+/* Warna dan huruf sama dengan dashboard Deduxion (assets/web/app.css) */
+:root{color-scheme:light dark;--bg:light-dark(#f0f5ea,#0b130e);--ink:light-dark(#13200f,#e6f1e2);--soft:light-dark(#55684f,#94aa9a);--line:light-dark(#d5e1cc,#213326);--lime-ink:light-dark(#3f6d07,#b6f03f);--panel:light-dark(#fafcf6,#121d16);--bar:light-dark(#0f1a13,#0b130e)}
+@font-face{font-family:"Bricolage";src:url(/assets/fonts/bricolage-grotesque-latin-600-normal.woff2) format("woff2");font-weight:600 700;font-display:swap}
+@font-face{font-family:"Figtree";src:url(/assets/fonts/figtree-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Figtree";src:url(/assets/fonts/figtree-latin-600-normal.woff2) format("woff2");font-weight:500 700;font-display:swap}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-a{color:var(--blue)}
-a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--lime-ink)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--lime-ink);outline-offset:3px;border-radius:4px}
 .wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,16px)}
 header{border-bottom:1px solid var(--line)}
-.top{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:20px 0}
-.brand{display:flex;align-items:center;gap:12px;font:600 17px/1.2 "Inter Tight",Inter,sans-serif}
-.brand svg{width:34px;height:34px;flex:none}
+.top{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:16px}
+.brand{color:#e6f1e2;text-decoration:none;display:flex;align-items:center;gap:12px;font:600 17px/1.2 Bricolage,"Segoe UI",system-ui,sans-serif}
+.brand svg{width:36px;height:36px;flex:none;border-radius:10px}
 .lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
 .lang a{display:inline-flex;align-items:center;min-height:38px;padding:0 16px;border-radius:999px;text-decoration:none;color:var(--soft);font-weight:500;font-size:15px}
 .lang a[aria-current=true]{background:var(--ink);color:var(--bg)}
 .title{padding:clamp(28px,5vw,56px) 0 clamp(24px,4vw,40px)}
-h1{font:700 clamp(32px,5vw,48px)/1.05 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h1{font:700 clamp(32px,5vw,48px)/1.05 Bricolage,"Segoe UI",system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
 .meta{color:var(--soft);margin:0;font-size:15.5px}
 .meta b{color:var(--ink);font-weight:600}
 .glance{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,32px);margin:0 0 clamp(28px,4vw,48px)}
-.glance h2{margin:0 0 6px;font:600 22px/1.2 "Inter Tight",Inter,sans-serif}
+.glance h2{margin:0 0 6px;font:600 22px/1.2 Bricolage,"Segoe UI",system-ui,sans-serif}
 .glance>p{margin:0 0 18px;color:var(--soft)}
 .points{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px 28px;margin:0;padding:0;list-style:none}
 .points li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start}
-.points svg{width:28px;height:28px;color:var(--blue)}
+.points svg{width:28px;height:28px;color:var(--lime-ink)}
 .points b{display:block;font-weight:600}
 .points span{color:var(--soft);font-size:15px;line-height:1.5}
 nav.toc{display:flex;flex-wrap:wrap;gap:6px 18px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:8px;font-size:15px}
 nav.toc a{text-decoration:none;color:var(--soft);padding:6px 0}
-nav.toc a:hover{color:var(--blue)}
+nav.toc a:hover{color:var(--lime-ink)}
 @media(min-width:900px){nav.toc{position:sticky;top:0;background:var(--bg);z-index:2}}
 main section{padding:26px 0 6px;border-bottom:1px solid var(--line)}
 main section:last-of-type{border-bottom:0}
-h3{font:600 21px/1.25 "Inter Tight",Inter,sans-serif;margin:0 0 10px;display:flex;gap:12px}
-h3 .n{color:var(--blue);min-width:1.6em}
+h3{font:600 21px/1.25 Bricolage,"Segoe UI",system-ui,sans-serif;margin:0 0 10px;display:flex;gap:12px}
+h3 .n{color:var(--lime-ink);min-width:1.6em}
 main p,main li{max-width:70ch}
 main ul{padding-left:1.2em}
 main li{margin:4px 0}
-.note{border-left:3px solid var(--blue);padding:4px 0 4px 14px;color:var(--soft);margin:14px 0}
+.note{border-left:3px solid var(--lime-ink);padding:4px 0 4px 14px;color:var(--soft);margin:14px 0}
 footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 48px;color:var(--soft);font-size:15px}
 footer p{margin:6px 0;max-width:80ch}
 [data-lang]{display:none}
 body.en [data-lang=en],body.ms [data-lang=ms]{display:block}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin:0 0 48px}
 .card{display:block;border:1px solid var(--line);border-radius:14px;padding:24px;text-decoration:none;color:var(--ink);background:var(--panel)}
-.card:hover{border-color:var(--blue)}
-.card h2{font:600 22px/1.2 "Inter Tight",Inter,sans-serif;margin:0 0 6px}
+.card:hover{border-color:var(--lime-ink)}
+.card h2{font:600 22px/1.2 Bricolage,"Segoe UI",system-ui,sans-serif;margin:0 0 6px}
 .card p{margin:0;color:var(--soft)}
-.card .go{display:inline-block;margin-top:14px;color:var(--blue);font-weight:600}
+.card .go{display:inline-block;margin-top:14px;color:var(--lime-ink);font-weight:600}
+header{background:var(--bar);border-bottom-color:light-dark(#0f1a13,#213326);color:#e6f1e2}
+.top .docs a,.top .lang a,.top .theme{color:#94aa9a}.top .docs a:hover,.top .theme:hover{color:#e6f1e2}.top .docs a[aria-current=page]{color:#fff;box-shadow:inset 0 -2px #b6f03f}
+.top .lang,.top .theme{border-color:#2f4836}.top .lang a[aria-current=true]{background:#b6f03f;color:#0b130e}
+.theme{display:grid;place-items:center;width:46px;height:46px;border:1px solid;border-radius:999px;background:none;cursor:pointer;padding:0}.theme svg{width:20px;height:20px}
+.top a:focus-visible,.top button:focus-visible{outline-color:#b6f03f}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap top">
-    <div class="brand">
-      <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#1f4fd8"/><path d="M17 7c-5 0-8.5 3.6-8.5 8.6V27l2.8-2.2 2.9 2.2 2.8-2.2 2.8 2.2 2.9-2.2 2.8 2.2V15.6C25.5 10.6 22 7 17 7Z" fill="#fff"/><circle cx="13.6" cy="16" r="1.9" fill="#1f4fd8"/><circle cx="20.4" cy="16" r="1.9" fill="#1f4fd8"/></svg>
+    <a class="brand" href="https://deduxion.shinichikudo.pw/">
+      <svg viewBox="52 52 408 408" aria-hidden="true"><rect width="512" height="512" fill="#0b130e"/><g transform="translate(256 256) scale(.80) translate(-262 -285)"><defs><clipPath id="crown"><path d="M100 236C100 128 170 66 256 66s156 62 156 170c-50 16-102 22-156 22s-106-6-156-22z"/></clipPath></defs><g transform="rotate(-45 256 326)"><rect x="236" y="432" width="40" height="30" fill="#86bd22"/><rect x="226" y="454" width="60" height="112" rx="26" fill="#b6f03f"/></g><circle cx="256" cy="326" r="112" fill="#14251a"/><circle cx="256" cy="326" r="112" fill="none" stroke="#b6f03f" stroke-width="32"/><path d="M182 358a80 80 0 0 0 46 46" fill="none" stroke="#dcfb9e" stroke-width="14" stroke-linecap="round" opacity=".55"/><path d="M212 312v30M300 312v30" stroke="#b6f03f" stroke-width="26" stroke-linecap="round"/><g stroke="#0b130e" stroke-width="13" stroke-linejoin="round"><path d="M112 214C62 222 22 254 8 300c58 6 122-4 176-38z" fill="#86bd22"/><path d="M400 214c50 8 90 40 104 86-58 6-122-4-176-38z" fill="#86bd22"/><path d="M100 236C100 128 170 66 256 66s156 62 156 170c-50 16-102 22-156 22s-106-6-156-22z" fill="#b6f03f"/></g><g clip-path="url(#crown)" stroke="#86bd22" stroke-width="13" fill="none"><path d="M90 128q166-44 332 0M86 186q170-40 340 0M156 40q-26 110-14 230M356 40q26 110 14 230"/></g><g stroke="#0b130e" stroke-width="13" stroke-linejoin="round"><path d="M100 236C100 128 170 66 256 66s156 62 156 170c-50 16-102 22-156 22s-106-6-156-22z" fill="none"/><path d="M196 256c-14-70 2-138 60-186 58 48 74 116 60 186-38 6-82 6-120 0z" fill="#b6f03f"/><path d="M252 70c-22-34-60-42-84-26 6 32 44 46 84 26zM260 70c22-34 60-42 84-26-6 32-44 46-84 26z" fill="#b6f03f"/><circle cx="256" cy="70" r="17" fill="#dcfb9e"/></g></g></svg>
       Deduxion
-    </div>
+    </a>
+    <button class="theme" id="theme" type="button" aria-label="Dark or light mode / Mod gelap atau cerah" title="Dark or light mode / Mod gelap atau cerah"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor"/></svg></button>
   </div>
 </header>
 <div class="wrap">
@@ -89,5 +91,18 @@ body.en [data-lang=en],body.ms [data-lang=ms]{display:block}
     <p>© 2021–2026 Shinichi Kudo (Deduxion). Deduxion is not affiliated with Discord Inc. "Discord" is a trademark of Discord Inc.</p>
   </div>
 </footer>
+<script>
+{
+  const root = document.documentElement;
+  const read = () => { try { return localStorage.getItem('ph_theme'); } catch { return null; } };
+  const saved = read();
+  if (saved === 'dark' || saved === 'light') root.dataset.theme = saved;
+  document.getElementById('theme').addEventListener('click', () => {
+    const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    root.dataset.theme = dark ? 'light' : 'dark';
+    try { localStorage.setItem('ph_theme', root.dataset.theme); } catch { /* tiada storan */ }
+  });
+}
+</script>
 </body>
 </html>
